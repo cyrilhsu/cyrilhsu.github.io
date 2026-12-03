@@ -133,7 +133,7 @@
             >
               <span class="career-stage__place">Germany</span>
               <span class="career-stage__years">2026–present</span>
-              <span class="career-stage__role">Research Scientist &amp; extreme-scale AI</span>
+              <span class="career-stage__role">Research Scientist</span>
             </button>
           </div>
         </div>
@@ -326,7 +326,7 @@
           const end = stage.dataset.endYear === 'present'
             ? currentYear
             : Number(stage.dataset.endYear);
-          stage.style.setProperty('--duration', Math.max(end - start, 1));
+          stage.style.setProperty('--duration', Math.max(end - start, 2));
         });
 
         function activate(tab, moveFocus = false) {
