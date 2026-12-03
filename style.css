@@ -340,6 +340,12 @@ section + section {
   --career-glow: rgba(24, 125, 140, .3);
 }
 
+.career-stage--germany {
+  --career-accent: #c1893a;
+  --career-deep: #8a5f22;
+  --career-glow: rgba(193, 137, 58, .3);
+}
+
 .career-stage:hover,
 .career-stage:focus-visible,
 .career-stage.is-active {
