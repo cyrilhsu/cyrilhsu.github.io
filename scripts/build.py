@@ -102,7 +102,9 @@ def render_pubs_cv():
             continue
         parts.append(f'<div class="pubgroup">{labels[kind]}</div>')
         for p in subset:
-            in_ = f"In {p['year']} {p['venue']}."
+            # venues that already carry their year (e.g. "Proceedings of the SC '25 ...")
+            # must not get a second prepended year
+            in_ = f"In {p['venue']}." if "Proceedings" in p["venue"] else f"In {p['year']} {p['venue']}."
             parts.append(
                 f'<div class="pub">{authors_cv(p)} ({p["year"]}). '
                 f'{html.escape(p["title"], quote=False)}. {in_}</div>'
