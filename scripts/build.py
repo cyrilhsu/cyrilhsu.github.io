@@ -139,7 +139,7 @@ def render_cv():
         linkedin=html.escape(prof["linkedin"], quote=True),
         summary=html.escape(prof["summary"], quote=False),
         education=edu, experience="\n".join(exp), languages=langs,
-        publications=render_pubs_cv()), encoding="utf-8")
+        publications=render_pubs_cv(), extras=""), encoding="utf-8")
     print("cv/cv.html regenerated")
 
 
