@@ -22,6 +22,7 @@ from string import Template
 ROOT = Path(__file__).resolve().parent.parent
 DATA = json.loads((ROOT / "data" / "site.json").read_text(encoding="utf-8"))
 CHECK = "--check" in sys.argv
+EXTRAS = ""  # set to extra section HTML for extended CV variants (see cv-site-pipeline/build_long.py)
 
 START = "<!-- PUBLICATIONS:BEGIN (generated from data/site.json by scripts/build.py; do not edit by hand) -->"
 END = "<!-- PUBLICATIONS:END -->"
@@ -139,7 +140,7 @@ def render_cv():
         linkedin=html.escape(prof["linkedin"], quote=True),
         summary=html.escape(prof["summary"], quote=False),
         education=edu, experience="\n".join(exp), languages=langs,
-        publications=render_pubs_cv(), extras=""), encoding="utf-8")
+        publications=render_pubs_cv(), extras=EXTRAS), encoding="utf-8")
     print("cv/cv.html regenerated")
 
 
