@@ -23,7 +23,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = json.loads((ROOT / "data" / "site.json").read_text(encoding="utf-8"))
 CHECK = "--check" in sys.argv
 
-START = "<!-- PUBLICATIONS:BEGIN (generated from data/site.json by scripts/build.py — do not edit by hand) -->"
+START = "<!-- PUBLICATIONS:BEGIN (generated from data/site.json by scripts/build.py; do not edit by hand) -->"
 END = "<!-- PUBLICATIONS:END -->"
 
 
