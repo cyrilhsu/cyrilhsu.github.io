@@ -1,0 +1,233 @@
+{
+  "profile": {
+    "name": "Cyril Shih-Huan Hsu",
+    "email": "c.hsu@fz-juelich.de",
+    "website": "https://cyrilhsu.github.io",
+    "scholar": "https://scholar.google.com/citations?user=BZOBZ14AAAAJ&hl=en",
+    "linkedin": "https://www.linkedin.com/in/shih-huan-hsu",
+    "summary": "AI researcher with a PhD in Informatics, specializing in deep reinforcement learning, Transformer-based architectures, generative models, and multi-agent systems. Research focuses on reliable decision-making, optimization, meta-learning, and coordination in complex networked environments, with applications spanning large-scale systems and decentralized agentic systems. Published in top-tier IEEE Transactions and leading international conferences."
+  },
+  "education": [
+    {
+      "degree": "PhD in Informatics",
+      "award": "Doctor of Science",
+      "institution": "University of Amsterdam",
+      "period": "2021.7 - 2025.7"
+    },
+    {
+      "degree": "Master's degree in Electrical Engineering",
+      "award": "Master of Science",
+      "institution": "National Taiwan University",
+      "period": "2013.9 - 2015.6"
+    },
+    {
+      "degree": "Bachelor's degree in Bio-environmental Systems Engineering",
+      "award": "Bachelor of Science",
+      "institution": "National Taiwan University",
+      "period": "2009.9 - 2013.6"
+    }
+  ],
+  "experience": [
+    {
+      "org": "Jülich Supercomputing Centre",
+      "role": "Research Scientist",
+      "location": "Jülich, Germany",
+      "period": "2026.11 - present",
+      "bullets": [
+        "Extreme-Scale AI and Simulation",
+        "JUPITER AI Factory (JAIF)"
+      ]
+    },
+    {
+      "org": "University of Amsterdam",
+      "role": "Postdoctoral Researcher",
+      "location": "Amsterdam, The Netherlands",
+      "period": "2025.9 - 2026.10",
+      "bullets": [
+        "Agentic AI-Driven Network Orchestration",
+        "Privacy-Preserving Coordination in Federated Systems"
+      ]
+    },
+    {
+      "org": "University of Amsterdam",
+      "role": "Teaching Assistant",
+      "location": "Amsterdam, The Netherlands",
+      "period": "2021.7 - 2025.7",
+      "bullets": [
+        "Advanced Deep Learning (Course)",
+        "Advanced Networking (Course)"
+      ]
+    },
+    {
+      "org": "NEC Laboratories Europe",
+      "role": "Visiting Researcher",
+      "location": "Heidelberg, Germany",
+      "period": "2024.7 - 2024.12",
+      "bullets": [
+        "Vision Transformer-Based Framework for Real-Time Radio Quality Prediction",
+        "Distributed Vision-Language Model-Based Multi-Robot Coordination System"
+      ]
+    },
+    {
+      "org": "Deep Cube SA",
+      "role": "CTO & Co-founder",
+      "location": "Lausanne, Switzerland",
+      "period": "2018.8 - 2021.5",
+      "bullets": [
+        "Glaucoma / Skin Disorder Screening System",
+        "Data Collection Platform for Medical Centers"
+      ]
+    },
+    {
+      "org": "Relajet Technologies Ltd.",
+      "role": "Technical Lead of AI",
+      "location": "Taipei, Taiwan",
+      "period": "2018.2 - 2020.2",
+      "bullets": [
+        "Real-Time Voice Identification / Speech Enhancement System"
+      ]
+    },
+    {
+      "org": "Emotibot Technologies Ltd.",
+      "role": "Machine Learning Researcher & Engineer",
+      "location": "Taipei, Taiwan",
+      "period": "2016.8 - 2018.2",
+      "bullets": [
+        "Real-Time Facial Recognition System",
+        "Deep Neural Networks for Embedded System"
+      ]
+    }
+  ],
+  "languages": [
+    {"language": "English", "level": "Fluent"},
+    {"language": "Mandarin", "level": "Native"}
+  ],
+  "publications": [
+    {
+      "type": "journal",
+      "authors": ["Hsu, C. S. H.", "Dalgkitsis, A.", "Grosso, P.", "& Papagianni, C."],
+      "year": 2026,
+      "title": "Transformer-Empowered Actor-Critic Reinforcement Learning for Sequence-Aware Service Function Chain Partitioning",
+      "venue": "IEEE Transactions on Network Science and Engineering (TNSE)",
+      "venue_year_prefix": false,
+      "link": "https://doi.org/10.1109/TNSE.2026.3689920"
+    },
+    {
+      "type": "journal",
+      "authors": ["Hsu, C. S. H.", "Martín-Pérez, J.", "De Vleeschauwer, D.", "Valcarenghi, L.", "Li, X.", "& Papagianni, C."],
+      "year": 2025,
+      "title": "A Deep RL Approach on Task Placement and Scaling of Edge Resources for Cellular Vehicle-to-Network Service Provisioning",
+      "venue": "IEEE Transactions on Network and Service Management (TNSM)",
+      "venue_year_prefix": false,
+      "link": "https://doi.org/10.1109/TNSM.2025.3570102"
+    },
+    {
+      "type": "journal",
+      "authors": ["Hsu, C. S. H.", "De Vleeschauwer, D.", "& Papagianni, C."],
+      "year": 2023,
+      "title": "SLA Decomposition for Network Slicing: A Deep Neural Network Approach",
+      "venue": "IEEE Networking Letters (NL)",
+      "venue_year_prefix": false,
+      "link": "https://doi.org/10.1109/LNET.2023.3310359"
+    },
+    {
+      "type": "conference",
+      "authors": ["Hsu, C. S. H.", "& Papagianni, C."],
+      "year": 2027,
+      "title": "CoINA: Bridging Privacy and Performance in Multi-Domain Service Function Chain Partitioning with Communication-Native Attention",
+      "venue": "IEEE International Conference on Computer Communications (INFOCOM)",
+      "venue_year_prefix": true,
+      "link": "https://arxiv.org/abs/2612.14070"
+    },
+    {
+      "type": "conference",
+      "authors": ["Hsu, C. S. H.", "Cheng, W. Y. C.", "& Papagianni, C."],
+      "year": 2026,
+      "title": "Progressive Semantic Communication for Efficient Edge-Cloud Vision-Language Models",
+      "venue": "IEEE Global Communications Conference (GLOBECOM)",
+      "venue_year_prefix": true,
+      "link": "https://arxiv.org/abs/2604.26508"
+    },
+    {
+      "type": "conference",
+      "authors": ["Hsu, C. S. H.", "Li, X.", "Zanzi, L.", "Yang, Z.", "Papagianni, C.", "& Costa-Pérez, X."],
+      "year": 2026,
+      "title": "MapViT: A Two-Stage Vision Transformer-Based Framework for Real-Time Radio Quality Map Prediction in Dynamic Environments",
+      "venue": "IEEE International Conference on Communications (ICC)",
+      "venue_year_prefix": true,
+      "link": "https://doi.org/10.1109/ICC59461.2026.11587241"
+    },
+    {
+      "type": "conference",
+      "authors": ["Dalgkitsis, A.", "Hsu, C. S. H.", "Papagianni, C.", "& Grosso, P."],
+      "year": 2026,
+      "title": "LLM-ASF6G: LLM-Based Algorithm Selection Framework for 6G Network Service Optimization",
+      "venue": "Joint European Conference on Networks and Communications & 6G Summit (EuCNC)",
+      "venue_year_prefix": true,
+      "link": "https://doi.org/10.1109/EuCNC/6GSummit68295.2026.11577403"
+    },
+    {
+      "type": "conference",
+      "authors": ["Hsu, C. S. H.", "Papagianni, C.", "& Grosso, P."],
+      "year": 2025,
+      "title": "RAILS: Risk-Aware Iterated Local Search for Joint SLA Decomposition and Service Provider Management in Multi-Domain Networks",
+      "venue": "IEEE Conference on High Performance Switching and Routing (HPSR)",
+      "venue_year_prefix": true,
+      "link": "https://doi.org/10.1109/HPSR64165.2025.11038864"
+    },
+    {
+      "type": "conference",
+      "authors": ["Dalgkitsis, A.", "Hsu, C. S. H.", "Papagianni, C.", "Grosso, P.", "& de Laat, C."],
+      "year": 2025,
+      "title": "LLM-based Optimization Algorithm Selection for High-Performance Networks Orchestration",
+      "venue": "Proceedings of the SC '25 Workshops of the International Conference for High Performance Computing, Networking, Storage and Analysis (SC Workshops)",
+      "venue_year_prefix": false,
+      "link": "https://doi.org/10.1145/3731599.3767458"
+    },
+    {
+      "type": "conference",
+      "authors": ["Hsu, C. S. H.", "De Vleeschauwer, D.", "Papagianni, C.", "& Grosso, P."],
+      "year": 2025,
+      "title": "Online SLA Decomposition: Enabling Real-Time Adaptation to Evolving Network Systems",
+      "venue": "Joint European Conference on Networks and Communications & 6G Summit (EuCNC)",
+      "venue_year_prefix": true,
+      "link": "https://doi.org/10.1109/EuCNC/6GSummit63408.2025.11037033"
+    },
+    {
+      "type": "conference",
+      "authors": ["Hsu, C. S. H.", "Martín-Pérez, J.", "Papagianni, C.", "& Grosso, P."],
+      "year": 2023,
+      "title": "V2N Service Scaling with Deep Reinforcement Learning",
+      "venue": "IEEE Conference on Network Operations and Management Symposium (NOMS)",
+      "venue_year_prefix": true,
+      "link": "https://doi.org/10.1109/NOMS56928.2023.10154358"
+    },
+    {
+      "type": "conference",
+      "authors": ["Sun, M. C.", "Hsu, C. S. H.", "Yang, M. C.", "& Chien, J. H."],
+      "year": 2018,
+      "title": "Context-Aware Cascade Attention-Based RNN for Video Emotion Recognition",
+      "venue": "First Asian Conference on Affective Computing and Intelligent Interaction (ACII Asia)",
+      "venue_year_prefix": true,
+      "link": "https://doi.org/10.1109/ACIIAsia.2018.8470372"
+    },
+    {
+      "type": "conference",
+      "authors": ["Chang, W. Y.", "Hsu, C. S. H.", "& Chien, J. H."],
+      "year": 2017,
+      "title": "FATAUVA-Net: An Integrated Deep Learning Framework for Facial Attribute Recognition, Action Unit Detection, and Valence-Arousal Estimation",
+      "venue": "IEEE Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)",
+      "venue_year_prefix": true,
+      "link": "https://doi.org/10.1109/CVPRW.2017.246"
+    },
+    {
+      "type": "conference",
+      "authors": ["Hsu, C. S. H.", "& Yu, T. L."],
+      "year": 2015,
+      "title": "Optimization by Pairwise Linkage Detection, Incremental Linkage Set, and Restricted/Back Mixing: DSMGA-II",
+      "venue": "Proceedings of the 2015 Annual Conference on Genetic and Evolutionary Computation (GECCO)",
+      "venue_year_prefix": false,
+      "link": "https://doi.org/10.1145/2739480.2754737"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>CV — $name</title>
+<style>
+  @page { size: A4; margin: 16mm 18mm 14mm 18mm; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { background: #fff; }
+  body {
+    font-family: "DejaVu Serif", "Liberation Serif", serif;
+    font-size: 9.6pt; line-height: 1.35; color: #000;
+  }
+  .page { width: 100%; }
+  h1 { font-size: 17pt; font-weight: bold; text-align: center; letter-spacing: 0.4pt; }
+  .contact { text-align: center; margin-top: 4pt; font-size: 9.2pt; }
+  .contact a { color: #000; }
+  h2 {
+    font-size: 11.5pt; font-weight: bold; font-variant: small-caps;
+    letter-spacing: 0.6pt;
+    margin: 11pt 0 4pt 0; padding-bottom: 1.5pt;
+    border-bottom: 0.8pt solid #000;
+  }
+  p.summary { text-align: justify; }
+  .row { display: flex; align-items: baseline; margin-top: 4pt; }
+  .row .l { flex: 0 0 46%; }
+  .row .c { flex: 1 1 auto; text-align: center; }
+  .row .r { flex: 0 0 24%; text-align: right; white-space: nowrap; }
+  .sub { font-style: italic; }
+  ul { margin: 1.5pt 0 0 16pt; }
+  li { margin-top: 1pt; }
+  .langs span { margin-right: 18pt; }
+  .pub { margin-top: 3.5pt; text-align: justify; padding-left: 12pt; position: relative; }
+  .pub::before { content: "•"; position: absolute; left: 1pt; }
+  .pubgroup { font-style: italic; font-weight: bold; margin-top: 8pt; }
+  a { text-decoration: underline; }
+</style>
+</head>
+<body>
+<div class="page">
+  <h1>$name</h1>
+  <div class="contact">$email · <a href="$website">Website</a> / <a href="$scholar">Google Scholar</a> / <a href="$linkedin">LinkedIn</a></div>
+
+  <h2>Professional Summary</h2>
+  <p class="summary">$summary</p>
+
+  <h2>Education</h2>
+  $education
+
+  <h2>Work Experience</h2>
+  $experience
+
+  <h2>Language Proficiencies</h2>
+  <p class="langs">$languages</p>
+
+  <h2>Publication List</h2>
+  $publications
+</div>
+</body>
+</html>
